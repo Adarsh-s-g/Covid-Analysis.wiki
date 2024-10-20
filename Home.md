@@ -41,8 +41,8 @@ Once the data was cleaned, SQL queries were used to explore various aspects of t
 
 The exploration results were visualized using Python, enabling a better understanding of the trends. The visualizations were created with libraries like Pandas, Matplotlib, and Seaborn.
 
-- **Jupyter Notebook**: [Link to `covid_visuals.ipynb`](../blob/main/visualizations/covid_visuals.ipynb)
-- **Python Visualization Script**: [Link to `visualization.py`](../blob/main/src/visualization.py)
+- **Jupyter Notebook**
+- **Python Visualization Script**
 
 ### Key Visualizations:
 1. **Daily Case Trends**: A line plot showing the daily increase in COVID-19 cases.
