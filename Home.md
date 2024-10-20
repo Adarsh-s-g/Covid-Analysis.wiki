@@ -21,9 +21,6 @@ This project analyzes COVID-19 data obtained from the official source. The data 
 
 The raw COVID-19 dataset was processed to handle missing values, incorrect data types, and other data quality issues. The cleaned data was saved as SQL tables for further analysis.
 
-- **SQL Script**: [Link to the `data_cleaning.sql`](../blob/main/sql/data_cleaning.sql)
-- **Raw Data**: [Link to `raw_data.csv`](../blob/main/data/raw_data.csv)
-- **Cleaned Data**: [Link to `cleaned_data.sql`](../blob/main/data/cleaned_data.sql)
 
 ### Key Cleaning Steps:
 1. **Handling Missing Values**: Replaced or removed missing data.
@@ -34,7 +31,6 @@ The raw COVID-19 dataset was processed to handle missing values, incorrect data 
 
 Once the data was cleaned, SQL queries were used to explore various aspects of the pandemic, including case numbers, recovery rates, and death rates.
 
-- **SQL Script for Exploration**: [Link to `data_exploration.sql`](../blob/main/sql/data_exploration.sql)
 
 ### Key Explorations:
 1. **Case Rates Over Time**: Analyzed how case rates changed over time.
